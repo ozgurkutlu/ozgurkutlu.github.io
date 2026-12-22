@@ -68,3 +68,12 @@ article p{margin:10px 0 14px;overflow-wrap:anywhere}
   .help{padding:32px 0}
   footer div{flex-direction:column;align-items:start}
 }
+.feature + .feature{margin-top:24px}
+.numberfusion{background:#101a37;color:#f6f5ff}
+.numberfusion .board{background:radial-gradient(ellipse at center,#352767,#0a1230 75%)}
+.numberfusion .board img{max-width:365px}
+.numberfusion small{color:#83f5d0}
+.numberfusion .actions a:first-child{background:#83f5d0}
+.numberfusion .actions a:first-child:hover{background:#afffe2}
+@media(max-width:740px){.numberfusion .board img{max-width:240px}}
+@media(max-width:350px){.numberfusion .game h2{font-size:22px}.numberfusion .row{gap:10px}.numberfusion small{font-size:12px}}
