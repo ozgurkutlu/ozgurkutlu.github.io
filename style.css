@@ -56,3 +56,15 @@ article p{margin:10px 0 14px;overflow-wrap:anywhere}
   .help{padding:32px 0}
   footer div{flex-direction:column;align-items:start}
 }
+
+.jade{margin-block:24px 0;background:#052f25}
+.jade-art{background:linear-gradient(90deg,#052f25,transparent 24%),url("sudoku-jade/hero.jpg") 98% 50%/auto 112% no-repeat}
+.jade h2 a{font-weight:inherit;text-decoration:none;color:inherit}
+.jade h2 a:hover{text-decoration:underline}
+.jade .actions a:first-child{background:#fac25e}
+.jade .actions a:first-child:hover{background:#ffda8c}
+@media(max-width:740px){
+  .jade-art{height:clamp(188px,56vw,300px);background-position:96% 53%;background-size:cover,auto 137%;mask-image:linear-gradient(#000 78%,transparent)}
+  .jade h2{font-size:clamp(21px,6.6vw,27px)}
+  .jade .actions{gap:14px}
+}
