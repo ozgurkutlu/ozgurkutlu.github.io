@@ -24,8 +24,6 @@ select{font:600 16px system-ui;background:white;color:var(--ink);padding:11px 15
 .stores span{display:flex;align-items:center;gap:7px;color:#ffe0a2;font-size:15px;font-weight:650}
 .stores span:before{content:"";width:8px;height:8px;background:#ffb349;border-radius:50%}
 .compact .stores span{color:#865117}
-.stores a{background:#101820;color:white;border:1px solid #ffffff75;padding:9px 12px;border-radius:9px;font-size:15px;text-decoration:none}
-.stores a:hover{background:#006a5b}
 .collection a:active{transform:scale(.97)}
 @media(max-width:740px){
  .collection{grid-template-columns:minmax(0,1fr)}
