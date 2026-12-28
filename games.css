@@ -32,3 +32,68 @@ select{font:600 16px system-ui;background:white;color:var(--ink);padding:11px 15
  .row img{width:60px;height:60px}
  .collection .demo .clues{gap:6px;font-size:13px}
 }
+
+.collection .feature[hidden] { display: none }
+.intro { margin-bottom: 18px }
+.filters {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 8px;
+  margin-bottom: 20px;
+}
+[data-genre="all"] { --tone: #09685c }
+[data-genre="puzzle"] { --tone: #653aa7; --tint: #eee4ff }
+[data-genre="logic"] { --tone: #175fa3; --tint: #dceeff }
+[data-genre="strategy"] { --tone: #99410d; --tint: #ffe6cf }
+[data-genre="competition"] { --tone: #ad294c; --tint: #ffe2eb }
+[data-genre="arcade"] { --tone: #765109; --tint: #ffefb3 }
+[data-genre] {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  border-radius: 30px;
+  font: 650 15px system-ui,sans-serif;
+}
+[data-genre] svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.9;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+.filters button {
+  min-height: 44px;
+  padding: 0 4px;
+  border: 1px solid #cbd5ce;
+  background: #fff;
+  color: var(--ink);
+  cursor: pointer;
+  transition: transform .12s, background-color .15s;
+}
+.filters svg { color: var(--tone) }
+.filters button:hover { border-color: var(--tone) }
+.filters button:active { transform: scale(.96) }
+.filters button:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px }
+.filters button[aria-pressed="true"] {
+  background: var(--tone);
+  border-color: var(--tone);
+  color: white;
+}
+.filters [aria-pressed="true"] svg { color: inherit }
+.tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 15px }
+.tags span { padding: 5px 11px; font-size: 13px; background: var(--tint); color: var(--tone) }
+.tags svg { width: 15px; height: 15px }
+@media(max-width: 820px) {
+  .filters { grid-template-columns: repeat(3, minmax(0, 1fr)) }
+  .filters button { font-size: 14px }
+  :lang(en).filters button[data-genre="competition"] { font-size: 13px }
+}
+@media(max-width: 380px) {
+  .filters { gap: 6px }
+  .filters button { font-size: 13px; gap: 4px }
+  .filters svg { width: 15px }
+  :lang(en).filters button[data-genre="competition"] svg { display: none }
+}

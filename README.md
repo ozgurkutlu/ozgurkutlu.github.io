@@ -7,3 +7,7 @@ After confirming the public listing and publisher, add the Apple numeric ID or G
 ## Store badges
 
 Use the unmodified localized assets from [Apple](https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/tr-tr?size=250x83) and [Google Play](https://play.google.com/intl/en_us/badges/static/images/badges/tr_badge_web_generic.png). Verify both language variants at 320 px and 390 px with one and two published platforms. Keep test IDs out of the deployed listings.
+
+## Genres
+
+Assign one or two genre keys per game ID in genres.js. Both languages use the same assignments. Verify that each filter shows the matching cards and jump options, and that All restores the full list. Without JavaScript the entire collection remains readable.
