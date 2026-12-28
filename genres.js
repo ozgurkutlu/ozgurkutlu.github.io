@@ -42,7 +42,7 @@ document.querySelector(".collection").before(filters);
 function label(key, element) {
   const [title, path] = categories[key];
   element.dataset.genre = key;
-  element.innerHTML = `<svg aria-hidden="true" viewBox="0 0 24 24"><path d="${path}"/></svg>`;
+  element.innerHTML = `<svg aria-hidden="true" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path d="${path}"/></svg>`;
   element.append(title);
   return element;
 }

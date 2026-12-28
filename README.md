@@ -11,3 +11,5 @@ Use the unmodified localized assets from [Apple](https://tools.applemediaservice
 ## Genres
 
 Assign one or two genre keys per game ID in genres.js. Both languages use the same assignments. Verify that each filter shows the matching cards and jump options, and that All restores the full list. Without JavaScript the entire collection remains readable.
+
+Version the games.css and genres.js URLs in both entry pages when changing the filter UI. Keep intrinsic SVG dimensions and the inline hidden rule so stale or unavailable styles cannot enlarge icons or expose filtered cards.
