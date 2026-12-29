@@ -13,3 +13,7 @@ Use the unmodified localized assets from [Apple](https://tools.applemediaservice
 Assign one or two genre keys per game ID in genres.js. Both languages use the same assignments. Verify that each filter shows the matching cards and jump options, and that All restores the full list. Without JavaScript the entire collection remains readable.
 
 Version the games.css and genres.js URLs in both entry pages when changing the filter UI. Keep intrinsic SVG dimensions and the inline hidden rule so stale or unavailable styles cannot enlarge icons or expose filtered cards.
+
+## Browser security
+
+Run `python3 .github/security.py --write` after reviewing any changes to HTML, scripts or inline styles. Review the diff and run `python3 .github/security.py` before publishing. The script pins local JS and existing inline code. Keep policy metadata before resource links. Verify both locales on mobile and desktop. A scheduled read-only Actions check tests public availability and policy presence every four hours. Review failed runs and enable workflow notifications in personal GitHub settings. Recover by reverting the affected change and rechecking the deployed pages.

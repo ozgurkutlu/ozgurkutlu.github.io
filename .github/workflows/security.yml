@@ -1,0 +1,28 @@
+name: Public site security
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '23 */4 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: python3 .github/security.py
+      - name: Check public availability and policy
+        if: github.event_name != 'push'
+        run: |
+          for path in index.html tr.html; do
+            curl --proto '=https' --max-time 20 --retry 2 -fsS "https://ozgurkutlu.github.io/$path" -o "$RUNNER_TEMP/document"
+            grep -q 'Content-Security-Policy' "$RUNNER_TEMP/document"
+            grep -q 'name="referrer" content="no-referrer"' "$RUNNER_TEMP/document"
+            grep -q 'integrity="sha384-' "$RUNNER_TEMP/document"
+          done
+          curl --proto '=https' --max-time 20 --retry 2 -fsS https://ozgurkutlu.github.io/catalog/v1.json | python3 -m json.tool >/dev/null
