@@ -1,4 +1,7 @@
 const genres = {
+  tenshore: ["strategy", "puzzle"],
+  kipiko: ["strategy", "competition"],
+  koylino: ["strategy", "competition"],
   "sudoku-jade": ["puzzle", "logic"],
   "prism-relay": ["arcade", "puzzle"],
   numberfusion: ["puzzle", "strategy"],

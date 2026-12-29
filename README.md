@@ -17,3 +17,16 @@ Version the games.css and genres.js URLs in both entry pages when changing the f
 ## Browser security
 
 Run `python3 .github/security.py --write` after reviewing any changes to HTML, scripts or inline styles. Review the diff and run `python3 .github/security.py` before publishing. The script pins local JS and existing inline code. Keep policy metadata before resource links. Verify both locales on mobile and desktop. A scheduled read-only Actions check tests public availability and policy presence every four hours. Review failed runs and enable workflow notifications in personal GitHub settings. Recover by reverting the affected change and rechecking the deployed pages.
+
+## App Store pages
+
+Use the [URL sheet](.github/store/urls.csv) for localized Marketing, Support and Privacy Policy fields. The shared rows select Turkish for Turkish browser locales and otherwise serve English with a visible language switch. Game owners verify saved store fields. The site never creates a store listing or invitation.
+
+Edit directory blurbs, genres.js, .github/store/play.txt (folder, theme, three Turkish steps, three English steps) and localized support/privacy sources. Run these from the root before publishing:
+
+    python3 .github/store/build.py
+    python3 .github/security.py --write
+    python3 .github/security.py
+    python3 .github/store/check.py
+
+Review generated localized and shared URLs at phone and desktop widths. Reconcile data disclosures with the shipping build before submitting. Update the expected game and URL counts when adding titles.

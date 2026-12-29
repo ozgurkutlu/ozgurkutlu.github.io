@@ -97,3 +97,7 @@ select{font:600 16px system-ui;background:white;color:var(--ink);padding:11px 15
   .filters svg { width: 15px }
   :lang(en).filters button[data-genre="competition"] svg { display: none }
 }
+
+.collection .more{color:inherit;text-decoration:none}
+.collection .more span{font-size:.62em;vertical-align:middle}
+.collection .more:hover,.collection .more:focus-visible{text-decoration:underline}
