@@ -9,6 +9,7 @@ const genres = {
   "coast-traffic": ["puzzle", "logic"],
   "project-bastion": ["strategy"],
   mivora: ["puzzle"],
+  purrchime: ["logic", "puzzle"],
   pulika: ["logic", "puzzle"],
   crownora: ["logic", "strategy"],
   pofinest: ["arcade", "puzzle"],

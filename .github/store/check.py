@@ -41,5 +41,5 @@ for game, lang, *urls in rows:
             if local.is_dir():
                 local = local/'index.html'
             assert local.is_file(),(file,href)
-assert len(seen) == 198
+assert len(seen) == 207
 print('Verified',len(seen),'App Store destinations')

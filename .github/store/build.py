@@ -7,7 +7,7 @@ from pathlib import Path
 site = 'https://ozgurkutlu.github.io'
 source = Path(__file__).parent
 rows = [line.split('|') for line in (source/'play.txt').read_text().splitlines()]
-assert len({r[0] for r in rows}) == 22
+assert len({r[0] for r in rows}) == 23
 labels = dict(logic='Mantık', strategy='Strateji', puzzle='Bulmaca', competition='Rekabet', arcade='Arcade')
 genre_map = dict(re.findall(r'^  "?([a-z-]+)"?: (\[.*?\])', Path('genres.js').read_text(), re.M))
 links = [['Game','Locale','Marketing URL','Support URL','Privacy Policy URL']]
