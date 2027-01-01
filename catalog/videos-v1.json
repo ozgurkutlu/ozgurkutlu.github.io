@@ -11,6 +11,17 @@
         "video": "catalog/pilot/crownora-en.mp4",
         "poster": "catalog/pilot/crownora-en.jpg"
       }
+    },
+    {
+      "gameId": "Purrchime",
+      "tr": {
+        "video": "catalog/videos/purrchime-v1-tr.mp4",
+        "poster": "catalog/videos/purrchime-v1-tr.jpg"
+      },
+      "en": {
+        "video": "catalog/videos/purrchime-v1-en.mp4",
+        "poster": "catalog/videos/purrchime-v1-en.jpg"
+      }
     }
   ]
 }
