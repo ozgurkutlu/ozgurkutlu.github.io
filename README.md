@@ -42,3 +42,29 @@ After script changes refresh integrity metadata with python3 .github/security.py
 --write. Check both locales on the directory and detail pages at 320, 390
 and 1366 px. Test opening, keyboard dismissal, missing entries and failed
 video requests. Keep shared fallback and store links intact.
+
+### Gameplay video delivery milestones
+
+Schedule media per game. Do not request a bulk recording pass. Keep suspended
+games on hold. Gallery implementation and offline fallback remain independent
+of the recording schedule.
+
+| Milestone | Game owner's handoff to Oyun Tanıtım Sitesi |
+| --- | --- |
+| First TestFlight upload | For a game with no previous TestFlight upload, capture and deliver gameplay from that first build during upload preparation. |
+| Store preparation | For every release, deliver fresh gameplay from the version going to the App Store or Google Play. Check the selected build again if the candidate changes. |
+
+Games already uploaded to TestFlight wait until store preparation. No catch-up
+recording or routine refresh on intermediate TestFlight builds is required.
+A previous beta clip does not fulfill the store milestone.
+
+For each handoff, supply the stable game ID, milestone, platform, version,
+build number, source revision and file locations privately. Include a silent
+H.264 MP4 of real play and a matching JPEG frame in each language (TR and EN).
+Exclude ads, personal data and development overlays. Keep media out of app builds.
+
+The website owner checks the build and language matches, then follows the
+[publication checklist](.github/check_videos.py) for approved media. Use fresh
+paths for replacements and preserve existing links for cached clients. Keep
+the current approved clip or normal fallback until the new pair is verified.
+Track delivery and live verification separately for each milestone.
