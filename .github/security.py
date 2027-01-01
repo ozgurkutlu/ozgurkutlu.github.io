@@ -28,6 +28,8 @@ def secure(path, text):
     rules = ["default-src 'none'", "base-uri 'none'", "form-action 'none'",
              "img-src 'self'", "font-src 'self'", "script-src 'self'" + ''.join(' '+h for h in scripts),
              "style-src 'self'" + ''.join(' '+h for h in styles), "upgrade-insecure-requests"]
+    if 'src="/gameplay.js"' in text:
+        rules.extend(["connect-src 'self'", "media-src 'self'"])
     marker = '<meta charset="utf-8">'
     assert text.count(marker) == 1
     text = re.sub(r'\n<meta http-equiv="Content-Security-Policy" content="[^"]+">\n<meta name="referrer" content="no-referrer">\n', '', text)

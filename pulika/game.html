@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self'; font-src 'self'; script-src 'self' 'sha384-0rSOIHhZG7FkSCqzWdIeHBno7FSCMJCWE/v85WghGTZH/NlbABfRJBf1mm72hPZz'; style-src 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self'; font-src 'self'; script-src 'self' 'sha384-0rSOIHhZG7FkSCqzWdIeHBno7FSCMJCWE/v85WghGTZH/NlbABfRJBf1mm72hPZz'; style-src 'self'; upgrade-insecure-requests; connect-src 'self'; media-src 'self'">
 <meta name="referrer" content="no-referrer">
 
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -14,6 +14,8 @@
 <link rel="icon" href="icon.png">
 <link rel="stylesheet" href="/game-page.css">
 <link rel="stylesheet" href="/badges.css">
+<link rel="stylesheet" href="/gameplay.css">
+<script defer src="/gameplay.js" integrity="sha384-3Ojc/hRXgLEXVn84lNT83hqErIep9QZDNTk8jT4CbBEpY1POcU6PFOAenlF6gGW+"></script>
 <script defer src="/stores.js" integrity="sha384-1SqVk/XtOdNdAeDT78XlL8Nl9/PzKP9fwhtFd8DMCOjVnZaylqetkqi5s7f0kh8f"></script>
 <script>if(/^tr(-|$)/i.test(navigator.language)) location.replace("game-tr.html")</script></head>
 <body class="pulika">

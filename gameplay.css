@@ -1,0 +1,41 @@
+button.watch-gameplay {
+  display:flex;position:relative;isolation:isolate;align-items:center;justify-content:flex-start;
+  width:100%;max-width:420px;min-height:88px;gap:13px;margin:0 0 20px;padding:16px;
+  background:#102835;color:white;border:1px solid #ffffff38;border-radius:16px;
+  overflow:hidden;cursor:pointer;font:700 16px/1.25 system-ui;text-align:left;
+}
+.copy .watch-gameplay{margin:22px 0 0}
+.watch-gameplay::before{
+  content:"";width:42px;height:42px;flex:none;border-radius:50%;background:#94efd6;
+  transition:transform .18s ease;
+}
+.watch-gameplay::after{
+  content:"";position:absolute;left:33px;width:0;height:0;
+  border-left:13px solid #102835;border-top:8px solid transparent;border-bottom:8px solid transparent;
+}
+button.watch-gameplay img{
+  position:absolute;inset:0 0 0 auto;width:48%;height:100%;object-fit:cover;object-position:50% 46%;
+  mask-image:linear-gradient(90deg,transparent,#000 66%);z-index:-1;border:0;border-radius:0;
+}
+.watch-gameplay:hover::before{transform:scale(1.1)}
+.watch-gameplay:active::before{transform:scale(.95)}
+.watch-gameplay:focus-visible,.gameplay-dialog button:focus-visible{outline:3px solid #ed8b47;outline-offset:3px}
+html:has(.gameplay-dialog[open]){overflow:hidden}
+dialog.gameplay-dialog{
+  position:fixed;inset:0;margin:auto;padding:0;border:0;border-radius:20px;
+  color:white;background:#101e2a;box-shadow:0 22px 70px #0006;
+  width:min(92vw,390px,calc((94vh - 56px)*.462));
+  width:min(92vw,390px,calc((94dvh - 56px)*.462));max-height:96dvh;
+}
+.gameplay-dialog::backdrop{background:#06161fcd;backdrop-filter:blur(6px)}
+.gameplay-dialog>div{display:flex;align-items:center;justify-content:space-between;padding:5px 8px 5px 18px;gap:6px}
+.gameplay-dialog b{font:700 16px/1.2 system-ui;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.gameplay-dialog button{border:0;border-radius:50%;background:#ffffff19;color:white;font:26px/1 system-ui;cursor:pointer;width:44px;height:44px;flex:none}
+.gameplay-dialog video{display:block;width:100%;max-height:calc(94dvh - 56px);object-fit:contain;background:#070e18}
+.gameplay-dialog p{margin:18px;color:white}
+@media(max-width:440px){
+  button.watch-gameplay{min-height:76px;font-size:15px;gap:10px;padding:12px}
+  button.watch-gameplay::after{left:29px}
+  button.watch-gameplay img{width:39%;mask-image:linear-gradient(90deg,transparent,#000 88%)}
+}
+@media(prefers-reduced-motion:reduce){.watch-gameplay::before{transition:none}}

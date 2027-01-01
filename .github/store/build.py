@@ -46,6 +46,8 @@ for key, color, *steps in rows:
 <link rel="icon" href="icon.png">
 <link rel="stylesheet" href="/game-page.css">
 <link rel="stylesheet" href="/badges.css">
+<link rel="stylesheet" href="/gameplay.css">
+<script defer src="/gameplay.js"></script>
 <script defer src="/stores.js"></script>
 </head>
 <body class="{key}">

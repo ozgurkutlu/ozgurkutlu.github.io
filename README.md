@@ -30,3 +30,15 @@ Edit directory blurbs, genres.js, .github/store/play.txt (folder, theme, three T
     python3 .github/store/check.py
 
 Review generated localized and shared URLs at phone and desktop widths. Reconcile data disclosures with the shipping build before submitting. Update the expected game and URL counts when adding titles.
+
+## Gameplay previews
+
+The directory and generated marketing pages load /catalog/videos-v1.json
+without downloading the weekly icon catalog. Map each new site's slug to
+its stable project ID in gameplay.js. Use only published, language-matched
+pairs verified by .github/check_videos.py. A missing translation leaves the
+original card intact. Media loads on demand from this origin only.
+After script changes refresh integrity metadata with python3 .github/security.py
+--write. Check both locales on the directory and detail pages at 320, 390
+and 1366 px. Test opening, keyboard dismissal, missing entries and failed
+video requests. Keep shared fallback and store links intact.
