@@ -30,6 +30,13 @@ for key, color, *steps in rows:
         demo = ''
         if key == 'sudoku-jade':
             demo = '<a class="demo" href="tr.html#practice">Demoyu oyna →</a>' if tr else '<a class="demo" href="./#practice">Play the demo →</a>'
+        screens = ''
+        if key == 'sudoku-jade':
+            images = [('play', 'Oyun tahtası' if tr else 'Puzzle board'),
+                      ('solved', 'Bölüm sonucu' if tr else 'Level result')]
+            screens = '<div class="jade-screens">' + ''.join(
+                f'<figure><a href="{scene}-1-1-16-{lang}.jpg"><img loading="lazy" width="720" height="1280" src="{scene}-1-1-16-{lang}.jpg" alt="{caption}"></a><figcaption>{caption}</figcaption></figure>'
+                for scene, caption in images) + '</div>'
         instructions = ''.join(f'<li>{escape(t)}</li>' for t in (steps[:3] if tr else steps[3:]))
         base = f'{site}/{key}/'
         links.append([unescape(title),lang]+[base+f'{kind}-{lang}.html' for kind in ['game','support','privacy']])
@@ -59,7 +66,7 @@ for key, color, *steps in rows:
 <div class="copy"><div class="tags">{tags}</div><h1>{title}</h1><p>{desc}</p>
 <div class="download"><div data-game="{key}"><span>{'Yakında' if tr else 'Coming soon'}</span></div>{demo}</div></div>
 </section>
-<section class="guide"><h2>{how}</h2><ol>{instructions}</ol></section>
+<section class="guide"><h2>{how}</h2><ol>{instructions}</ol>{screens}</section>
 </main>
 <footer><a href="support-{lang}.html">{support} ↗</a><a href="privacy-{lang}.html">{privacy} ↗</a><a href="mailto:wobgant@gmail.com?subject={key}">wobgant@gmail.com</a></footer>
 </body></html>

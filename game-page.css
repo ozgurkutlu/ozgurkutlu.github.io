@@ -52,6 +52,11 @@ footer{padding:18px 2% 28px;gap:15px;font-size:14px}
 footer a:last-child{margin:0}
 }
 @media(max-width:400px){nav a:first-child{display:none}}
+.jade-screens{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,3vw,28px);margin:28px auto 0;max-width:540px}
+.jade-screens figure{margin:0;text-align:center;color:var(--tone);font-weight:650;font-size:15px}
+.jade-screens img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid #174d3b26;box-shadow:0 6px 16px #08352a0d}
+.jade-screens a{display:block;cursor:zoom-in;border-radius:16px}
+.jade-screens figcaption{margin-top:10px}
 /* Themes */
 .sudoku-jade{--tone:#124539}
 .prism-relay{--tone:#352967}

@@ -22,6 +22,17 @@
         "video": "catalog/videos/purrchime-v1-en.mp4",
         "poster": "catalog/videos/purrchime-v1-en.jpg"
       }
+    },
+    {
+      "gameId": "Sudoku",
+      "tr": {
+        "video": "catalog/videos/sudoku-jade-1-1-16-tr.mp4",
+        "poster": "catalog/videos/sudoku-jade-1-1-16-tr.jpg"
+      },
+      "en": {
+        "video": "catalog/videos/sudoku-jade-1-1-16-en.mp4",
+        "poster": "catalog/videos/sudoku-jade-1-1-16-en.jpg"
+      }
     }
   ]
 }
