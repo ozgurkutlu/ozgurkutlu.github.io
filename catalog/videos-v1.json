@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "videos": [
+    {
+      "gameId": "QueensPuzzle",
+      "tr": {
+        "video": "catalog/pilot/crownora-tr.mp4",
+        "poster": "catalog/pilot/crownora-tr.jpg"
+      },
+      "en": {
+        "video": "catalog/pilot/crownora-en.mp4",
+        "poster": "catalog/pilot/crownora-en.jpg"
+      }
+    }
+  ]
+}

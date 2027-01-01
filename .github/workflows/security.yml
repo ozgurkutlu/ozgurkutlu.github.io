@@ -16,6 +16,7 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 .github/security.py
+      - run: python3 .github/check_videos.py
       - name: Check public availability and policy
         if: github.event_name != 'push'
         run: |
